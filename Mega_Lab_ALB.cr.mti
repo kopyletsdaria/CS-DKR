@@ -1,0 +1,15 @@
+C:/altera/91/modelsim_ase/examples/DKR.v {1 {vlog -work work -nocovercells C:/altera/91/modelsim_ase/examples/DKR.v
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module ALB
+
+Top level modules:
+	ALB
+
+} {} {}} C:/altera/91/modelsim_ase/examples/Test_Bench.v {1 {vlog -work work -nocovercells C:/altera/91/modelsim_ase/examples/Test_Bench.v
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module ALB_tb
+
+Top level modules:
+	ALB_tb
+
+} {} {}}
